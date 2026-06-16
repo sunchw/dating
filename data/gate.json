@@ -1,0 +1,20 @@
+{
+  "id": "restaurant_gate",
+  "name": "餐厅大门",
+
+  "stats": {
+    "hp": 1000,
+    "max_hp": 1000,
+    "armor": 0
+  },
+
+  "behavior": {
+    "type": "objective",
+    "lose_condition": "hp <= 0",
+    "damage_sources": ["enemy_attack"]
+  },
+
+  "repair": {
+    "enabled": false
+  }
+}

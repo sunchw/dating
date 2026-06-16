@@ -1,0 +1,144 @@
+[
+  {
+    "id": "lobster_taco",
+    "name": "龙虾塔可",
+    "type": "projectile_weapon",
+    "rarity": "rare",
+    "stackable": false,
+    "stats": {
+      "damage": 45,
+      "aoe_radius": 1.5,
+      "projectile_speed": 12.0,
+      "range": 6.0,
+      "cooldown": 1.2
+    },
+    "effects": [
+      { "type": "burn", "duration": 5.0, "tick_damage": 8 },
+      { "type": "knockback", "force": 6.0 }
+    ],
+    "behavior": {
+      "travel_type": "arc_throw",
+      "explode_on_hit": true,
+      "piercing": false
+    }
+  },
+
+  {
+    "id": "pizza_shield",
+    "name": "披萨盾牌",
+    "type": "deployable_defense",
+    "rarity": "common",
+    "stackable": true,
+    "stats": {
+      "hp": 180,
+      "block_radius": 1.4,
+      "damage_reduction": 0.6,
+      "bite_time_multiplier": 1.5
+    },
+    "effects": [],
+    "behavior": {
+      "placement": "ground",
+      "enemy_ai_priority": 90,
+      "consume_mode": "bite_until_hp_zero",
+      "blocks_enemy_movement": true,
+      "on_destroy": "allow_enemy_continue"
+    },
+    "target_tags": ["food_blocker"]
+  },
+
+  {
+    "id": "frost_milkshake",
+    "name": "冰霜奶昔",
+    "type": "projectile_weapon",
+    "rarity": "common",
+    "stackable": false,
+    "stats": {
+      "damage": 25,
+      "aoe_radius": 2.0,
+      "projectile_speed": 10.0,
+      "range": 5.0,
+      "cooldown": 1.5
+    },
+    "effects": [
+      { "type": "freeze", "duration": 3.0, "slow_percent": 0.5 }
+    ],
+    "behavior": {
+      "travel_type": "arc_throw",
+      "explode_on_hit": true,
+      "piercing": false
+    }
+  },
+
+  {
+    "id": "bomb_pie",
+    "name": "爆裂派",
+    "type": "projectile_weapon",
+    "rarity": "rare",
+    "stackable": false,
+    "stats": {
+      "damage": 60,
+      "aoe_radius": 0.5,
+      "projectile_speed": 15.0,
+      "range": 8.0,
+      "cooldown": 2.0
+    },
+    "effects": [
+      { "type": "knockback", "force": 8.0 }
+    ],
+    "behavior": {
+      "travel_type": "arc_throw",
+      "explode_on_hit": true,
+      "piercing": true
+    }
+  },
+
+  {
+    "id": "cheese_fortress",
+    "name": "芝士堡垒",
+    "type": "deployable_defense",
+    "rarity": "rare",
+    "stackable": true,
+    "stats": {
+      "hp": 300,
+      "block_radius": 1.6,
+      "damage_reduction": 0.7,
+      "bite_time_multiplier": 2.0
+    },
+    "effects": [
+      { "type": "slow_aura", "radius": 2.0, "slow_percent": 0.3 }
+    ],
+    "behavior": {
+      "placement": "ground",
+      "enemy_ai_priority": 95,
+      "consume_mode": "bite_until_hp_zero",
+      "blocks_enemy_movement": true,
+      "on_destroy": "allow_enemy_continue"
+    },
+    "target_tags": ["food_blocker"]
+  },
+
+  {
+    "id": "spicy_trap",
+    "name": "辣酱陷阱",
+    "type": "deployable_defense",
+    "rarity": "common",
+    "stackable": true,
+    "stats": {
+      "hp": 80,
+      "block_radius": 1.0,
+      "damage_reduction": 0.2,
+      "bite_time_multiplier": 1.0
+    },
+    "effects": [
+      { "type": "damage_reflect", "reflect_percent": 0.5 }
+    ],
+    "behavior": {
+      "placement": "ground",
+      "enemy_ai_priority": 70,
+      "consume_mode": "bite_until_hp_zero",
+      "blocks_enemy_movement": true,
+      "on_destroy": "explode_damage_biter"
+    },
+    "target_tags": ["food_blocker"]
+  }
+]

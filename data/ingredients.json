@@ -1,0 +1,68 @@
+[
+  {
+    "id": "spicy_lobster_meat",
+    "name": "麻辣龙虾肉",
+    "type": "ingredient",
+    "tags": ["seafood", "spicy", "protein"]
+  },
+  {
+    "id": "baked_flatbread",
+    "name": "烤面饼",
+    "type": "ingredient",
+    "tags": ["grain", "base"]
+  },
+  {
+    "id": "flame_bell_pepper",
+    "name": "火焰彩椒",
+    "type": "ingredient",
+    "tags": ["vegetable", "spicy", "fire"]
+  },
+  {
+    "id": "spicy_sauce",
+    "name": "香辣辣酱",
+    "type": "ingredient",
+    "tags": ["condiment", "spicy"]
+  },
+  {
+    "id": "dough",
+    "name": "面团",
+    "type": "ingredient",
+    "tags": ["grain", "base"]
+  },
+  {
+    "id": "tomato",
+    "name": "番茄",
+    "type": "ingredient",
+    "tags": ["vegetable", "acid"]
+  },
+  {
+    "id": "cheese",
+    "name": "芝士",
+    "type": "ingredient",
+    "tags": ["dairy", "fat"]
+  },
+  {
+    "id": "sausage",
+    "name": "香肠",
+    "type": "ingredient",
+    "tags": ["protein", "processed_meat"]
+  },
+  {
+    "id": "magic_spice",
+    "name": "魔法香料",
+    "type": "ingredient",
+    "tags": ["condiment", "magic"]
+  },
+  {
+    "id": "frost_cream",
+    "name": "冰霜奶油",
+    "type": "ingredient",
+    "tags": ["dairy", "ice"]
+  },
+  {
+    "id": "bomb_fruit",
+    "name": "爆裂果实",
+    "type": "ingredient",
+    "tags": ["fruit", "explosive"]
+  }
+]

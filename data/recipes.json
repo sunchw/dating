@@ -1,0 +1,118 @@
+[
+  {
+    "id": "lobster_taco",
+    "name": "龙虾塔可",
+    "category": "projectile_weapon",
+    "ingredients": [
+      "spicy_lobster_meat",
+      "baked_flatbread",
+      "flame_bell_pepper",
+      "spicy_sauce"
+    ],
+    "processing_steps": [
+      { "station": "workbench", "duration": 3.0, "description": "切碎龙虾肉与彩椒" },
+      { "station": "oven", "duration": 4.0, "description": "烘焙面饼" },
+      { "station": "packaging", "duration": 2.0, "description": "组装塔可并淋酱" }
+    ],
+    "output": {
+      "type": "projectile_weapon",
+      "item_id": "lobster_taco"
+    }
+  },
+  {
+    "id": "pizza_shield",
+    "name": "披萨盾牌",
+    "category": "deployable_defense",
+    "ingredients": [
+      "dough",
+      "tomato",
+      "cheese",
+      "sausage"
+    ],
+    "processing_steps": [
+      { "station": "workbench", "duration": 3.0, "description": "揉制面饼并铺料" },
+      { "station": "oven", "duration": 5.0, "description": "烤制披萨" },
+      { "station": "packaging", "duration": 2.0, "description": "切割并包装成盾牌" }
+    ],
+    "output": {
+      "type": "deployable_defense",
+      "item_id": "pizza_shield"
+    }
+  },
+  {
+    "id": "frost_milkshake",
+    "name": "冰霜奶昔",
+    "category": "projectile_weapon",
+    "ingredients": [
+      "frost_cream",
+      "tomato",
+      "magic_spice"
+    ],
+    "processing_steps": [
+      { "station": "workbench", "duration": 2.0, "description": "混合冰霜奶油与番茄汁" },
+      { "station": "packaging", "duration": 2.0, "description": "撒入魔法香料，封装成投掷瓶" }
+    ],
+    "output": {
+      "type": "projectile_weapon",
+      "item_id": "frost_milkshake"
+    }
+  },
+  {
+    "id": "bomb_pie",
+    "name": "爆裂派",
+    "category": "projectile_weapon",
+    "ingredients": [
+      "bomb_fruit",
+      "dough",
+      "sausage",
+      "spicy_sauce"
+    ],
+    "processing_steps": [
+      { "station": "workbench", "duration": 3.0, "description": "将爆裂果实去核切碎" },
+      { "station": "oven", "duration": 4.0, "description": "烘焙派皮并填入馅料" },
+      { "station": "packaging", "duration": 2.0, "description": "封装成投掷用派" }
+    ],
+    "output": {
+      "type": "projectile_weapon",
+      "item_id": "bomb_pie"
+    }
+  },
+  {
+    "id": "cheese_fortress",
+    "name": "芝士堡垒",
+    "category": "deployable_defense",
+    "ingredients": [
+      "cheese",
+      "dough",
+      "tomato",
+      "frost_cream"
+    ],
+    "processing_steps": [
+      { "station": "workbench", "duration": 3.0, "description": "混合芝士与冰霜奶油" },
+      { "station": "oven", "duration": 5.0, "description": "烤制厚芝士壁" },
+      { "station": "packaging", "duration": 2.0, "description": "塑形为防御堡垒" }
+    ],
+    "output": {
+      "type": "deployable_defense",
+      "item_id": "cheese_fortress"
+    }
+  },
+  {
+    "id": "spicy_trap",
+    "name": "辣酱陷阱",
+    "category": "deployable_defense",
+    "ingredients": [
+      "spicy_sauce",
+      "flame_bell_pepper",
+      "bomb_fruit"
+    ],
+    "processing_steps": [
+      { "station": "workbench", "duration": 2.0, "description": "混合辣酱与爆裂果浆" },
+      { "station": "packaging", "duration": 2.0, "description": "灌入彩椒容器，封装成陷阱" }
+    ],
+    "output": {
+      "type": "deployable_defense",
+      "item_id": "spicy_trap"
+    }
+  }
+]

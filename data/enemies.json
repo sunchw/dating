@@ -1,0 +1,136 @@
+[
+  {
+    "id": "rat",
+    "name": "老鼠",
+    "type": "enemy",
+    "role": "swarm_rusher",
+    "stats": {
+      "hp": 35,
+      "move_speed": 2.8
+    },
+    "ai_behavior": {
+      "target": "restaurant_gate",
+      "aggression": 0.9,
+      "state_machine": [
+        "move_to_gate",
+        "bite_blocker_if_blocked",
+        "attack_gate",
+        "die_on_zero_hp"
+      ],
+      "prefers_shortest_path": true
+    },
+    "combat": {
+      "target_priority": ["food_blocker", "restaurant_gate"],
+      "blocker_dps": 8,
+      "gate_dps": 5
+    }
+  },
+
+  {
+    "id": "goose",
+    "name": "鹅",
+    "type": "enemy",
+    "role": "disruptor",
+    "stats": {
+      "hp": 120,
+      "move_speed": 1.8
+    },
+    "ai_behavior": {
+      "target": "restaurant_gate",
+      "aggression": 0.7,
+      "state_machine": [
+        "advance",
+        "bite_blocker_if_blocked",
+        "attack_gate",
+        "push_forward"
+      ],
+      "knockback_chance": 0.3
+    },
+    "combat": {
+      "target_priority": ["food_blocker", "restaurant_gate"],
+      "blocker_dps": 12,
+      "gate_dps": 9
+    }
+  },
+
+  {
+    "id": "weasel",
+    "name": "黄鼠狼",
+    "type": "enemy",
+    "role": "fast_saboteur",
+    "stats": {
+      "hp": 70,
+      "move_speed": 3.2
+    },
+    "ai_behavior": {
+      "target": "restaurant_gate",
+      "aggression": 0.85,
+      "state_machine": [
+        "stealth_move",
+        "dash_to_gate",
+        "bite_blocker_if_blocked",
+        "burst_attack_gate"
+      ],
+      "dodge_chance": 0.4
+    },
+    "combat": {
+      "target_priority": ["food_blocker", "restaurant_gate"],
+      "blocker_dps": 14,
+      "gate_dps": 10
+    }
+  },
+
+  {
+    "id": "fox",
+    "name": "狐狸",
+    "type": "enemy",
+    "role": "smart_breaker",
+    "stats": {
+      "hp": 150,
+      "move_speed": 2.2
+    },
+    "ai_behavior": {
+      "target": "restaurant_gate",
+      "aggression": 0.8,
+      "state_machine": [
+        "evaluate_path",
+        "avoid_blockers",
+        "bite_blocker_if_blocked",
+        "attack_gate"
+      ],
+      "adaptive_targeting": true
+    },
+    "combat": {
+      "target_priority": ["food_blocker", "restaurant_gate"],
+      "blocker_dps": 16,
+      "gate_dps": 12
+    }
+  },
+
+  {
+    "id": "boar",
+    "name": "野猪",
+    "type": "enemy",
+    "role": "tank_breacher",
+    "stats": {
+      "hp": 260,
+      "move_speed": 1.6
+    },
+    "ai_behavior": {
+      "target": "restaurant_gate",
+      "aggression": 0.6,
+      "state_machine": [
+        "charge_forward",
+        "bite_blocker_if_blocked",
+        "slam_gate",
+        "continuous_attack"
+      ],
+      "charge_damage_multiplier": 1.5
+    },
+    "combat": {
+      "target_priority": ["food_blocker", "restaurant_gate"],
+      "blocker_dps": 24,
+      "gate_dps": 20
+    }
+  }
+]
